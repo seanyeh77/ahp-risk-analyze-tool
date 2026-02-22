@@ -1,0 +1,29 @@
+[{
+  "name": "脆弱風險",
+  "display_name": "vulnerability_risk",
+  "folder": "data/vulnerability_risk",
+  "property": [
+    { "name": "中低收入", "display_name": "low_income" },
+    { "name": "家暴事件", "display_name": "domestic_violence" },
+    { "name": "性侵事件", "display_name": "sexual_assault" },
+    { "name": "多生育", "display_name": "high_birth_rate" },
+    { "name": "自然災害", "display_name": "natural_disaster" },
+    { "name": "社會孤立", "display_name": "social_isolation" }
+  ]
+},{
+  "name": "災害潛勢",
+  "display_name": "disaster_potential",
+  "folder": "data/disaster_potential",
+  "property": [
+    { "name": "水災", "display_name": "flooding_potential" },
+    { "name": "海嘯", "display_name": "tsunami_potential" },
+    { "name": "土壤液化", "display_name": "soil_liquefaction_potential" },
+    { "name": "活動斷層敏感", "display_name": "active_fault_sensitivity" },
+    { "name": "火山風險", "display_name": "volcanic_potential" },
+    { "name": "土石流風險", "display_name": "debris_flow_potential" },
+    { "name": "崩塌風險", "display_name": "collapse_potential" },
+    { "name": "山崩風險", "display_name": "landslide_potential" },
+    { "name": "順向坡風險", "display_name": "dip_slope_potential" },
+    { "name": "核災風險", "display_name": "nuclear_disaster_potential" }
+  ]
+}]
