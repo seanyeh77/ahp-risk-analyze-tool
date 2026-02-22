@@ -171,7 +171,7 @@ The `ahp.json` file contains the final weighted priorities for each risk categor
 ## Project Structure
 
 ```
-AHP/
+/ahp-risk-analyze-tool
 ├── README.md                    # Project documentation
 ├── pyproject.toml              # Python dependencies
 ├── uv.lock                     # Dependency lock file
