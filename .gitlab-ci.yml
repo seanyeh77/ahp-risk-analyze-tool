@@ -39,8 +39,6 @@ test:
       coverage_report:
         coverage_format: cobertura
         path: coverage.xml
-    paths:
-      - coverage.xml
     expire_in: 1 week
 
 # Run tests on Python 3.11
